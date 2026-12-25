@@ -4,12 +4,10 @@
 
 I've led procurement, logistics and ERP implementations on major construction projects. In my spare time I turn that field knowledge into small apps and tools, built with AI.
 
-**Open project: [ImeceOS](https://github.com/sedatonat/ImeceOS)**
-
+**Open project: [ImeceOS](https://github.com/sedatonat/ImeceOS)**<br>
 A free, open-source ERP for construction and EPC companies, built from 25 years of field experience: procurement, site, warehouse, quality, documents and cost in one place. Fork it, use it, or just take ideas. Feedback is very welcome: [open an issue](https://github.com/sedatonat/ImeceOS/issues/new).
 
-**Open list: [Awesome Claude Skills](https://github.com/sedatonat/awesome-claude-skills)**
-
+**Open list: [Awesome Claude Skills](https://github.com/sedatonat/awesome-claude-skills)**<br>
 A curated list of Claude skills, plugins and tools, grouped by category. Each entry links to the original repo and explains what it does, when to use it and how to install it. If it helps you, give it a star; to add a skill, [open an issue](https://github.com/sedatonat/awesome-claude-skills/issues/new).
 
 **Now**
